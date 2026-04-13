@@ -1,0 +1,113 @@
+[
+  {
+    "id": "count_01",
+    "question": "How many employees are there in total?",
+    "expected_answer": "There are 8 employees.",
+    "category": "count",
+    "difficulty": "easy",
+    "expected_result": "[(8,)]"
+  },
+  {
+    "id": "lookup_01",
+    "question": "What is the name of the album with ID 1?",
+    "expected_answer": "The album with ID 1 is For Those About To Rock We Salute You.",
+    "category": "lookup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "filter_01",
+    "question": "Which customers are from Brazil?",
+    "expected_answer": "The customers from Brazil are Roberto Almeida, Luís Gonçalves, Eduardo Martins, Fernanda Ramos, and Alexandre Rocha.",
+    "category": "filter",
+    "difficulty": "medium"
+  },
+  {
+    "id": "aggregation_01",
+    "question": "Which genre on average has the longest tracks?",
+    "expected_answer": "Sci Fi & Fantasy has the longest tracks on average.",
+    "category": "aggregation",
+    "difficulty": "medium"
+  },
+  {
+    "id": "join_01",
+    "question": "Which artist has the most albums?",
+    "expected_answer": "Iron Maiden has the most albums, with 21 albums.",
+    "category": "join",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ranking_01",
+    "question": "Who are the top 5 customers by total spending?",
+    "expected_answer": "The top 5 customers by total spending are Helena Holý, Richard Cunningham, Luis Rojas, Ladislav Kovács, and Hugh O'Reilly.",
+    "category": "ranking",
+    "difficulty": "hard"
+  },
+  {
+    "id": "count_02",
+    "question": "How many invoices were issued in 2009?",
+    "expected_answer": "There were 83 invoices issued in 2009.",
+    "category": "count",
+    "difficulty": "easy",
+    "expected_result": "[(83,)]"
+  },
+  {
+    "id": "count_03",
+    "question": "How many Rock tracks are there?",
+    "expected_answer": "There are 1297 Rock tracks.",
+    "category": "count",
+    "difficulty": "easy",
+    "expected_result": "[(1297,)]"
+  },
+  {
+    "id": "ranking_02",
+    "question": "What is the longest track in the database?",
+    "expected_answer": "The longest track is Occupation / Precipice.",
+    "category": "ranking",
+    "difficulty": "medium"
+  },
+  {
+    "id": "aggregation_02",
+    "question": "Which country has the most customers?",
+    "expected_answer": "The USA has the most customers, with 13 customers.",
+    "category": "aggregation",
+    "difficulty": "medium"
+  },
+  {
+    "id": "count_04",
+    "question": "How many playlists are there?",
+    "expected_answer": "There are 18 playlists.",
+    "category": "count",
+    "difficulty": "easy",
+    "expected_result": "[(18,)]"
+  },
+  {
+    "id": "aggregation_03",
+    "question": "What is the maximum invoice total?",
+    "expected_answer": "The maximum invoice total is 25.86.",
+    "category": "aggregation",
+    "difficulty": "easy",
+    "expected_result": "[(25.86,)]"
+  },
+  {
+    "id": "lookup_02",
+    "question": "What media types are available?",
+    "expected_answer": "The available media types are MPEG audio file, Protected AAC audio file, Protected MPEG-4 video file, Purchased AAC audio file, and AAC audio file.",
+    "category": "lookup",
+    "difficulty": "medium"
+  },
+  {
+    "id": "aggregation_04",
+    "question": "What is the average length of Jazz tracks in milliseconds?",
+    "expected_answer": "The average length of Jazz tracks is 291755.38 milliseconds.",
+    "category": "aggregation",
+    "difficulty": "medium"
+  },
+  {
+    "id": "count_05",
+    "question": "How many tracks have no composer listed?",
+    "expected_answer": "There are 978 tracks with no composer listed.",
+    "category": "count",
+    "difficulty": "easy",
+    "expected_result": "[(978,)]"
+  }
+]
